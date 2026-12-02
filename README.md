@@ -20,7 +20,7 @@ Aplicación web corporativa enfocada en conversión B2B (CRO) y monitoreo comerc
 ### 3. Webhooks conectados (n8n Cloud)
 Configurados en `src/services/leadService.ts` mediante la bandera `USE_PRODUCTION_WEBHOOK = true`:
 - **Alta de Leads (`POST` — Producción):** `https://matrix-hostel-troubleshooting-heroes.trycloudflare.com/webhook/formulario-leads`
-- **Consulta de Leads (`GET` — Producción):** `https://nicoriquelme97.app.n8n.cloud/webhook/leads-vista-admin`
+- **Consulta de Leads (`GET` — Producción):** `https://matrix-hostel-troubleshooting-heroes.trycloudflare.com/webhook/leads-vista-admin`
 - *(Endpoints de prueba soportados: `/webhook-test/formulario-leads` y `/webhook-test/leads-vista-admin`).*
 
 ### 4. Tabla o base utilizada

@@ -28,7 +28,7 @@ La aplicación se comunica con **n8n Cloud** mediante dos flujos independientes 
   - **Producción:** `https://matrix-hostel-troubleshooting-heroes.trycloudflare.com/webhook/formulario-leads`
   - **Test:** `https://nicoriquelme97.app.n8n.cloud/webhook-test/formulario-leads`
 - **Webhook de Consulta y Vista Admin (`GET`):**
-  - **Producción:** `https://nicoriquelme97.app.n8n.cloud/webhook/leads-vista-admin`
+  - **Producción:** `https://matrix-hostel-troubleshooting-heroes.trycloudflare.com/webhook/leads-vista-admin`
   - **Test:** `https://nicoriquelme97.app.n8n.cloud/webhook-test/leads-vista-admin`
 
 ---
