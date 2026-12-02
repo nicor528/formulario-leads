@@ -16,7 +16,7 @@ export const WEBHOOK_TEST_URL =
 
 export const WEBHOOK_PROD_URL =
   import.meta.env.VITE_LEAD_WEBHOOK_PROD_URL ||
-  'https://nicoriquelme97.app.n8n.cloud/webhook/formulario-leads';
+  'https://matrix-hostel-troubleshooting-heroes.trycloudflare.com/webhook/formulario-leads';
 
 export const WEBHOOK_URL: string =
   import.meta.env.VITE_LEAD_WEBHOOK_URL ||

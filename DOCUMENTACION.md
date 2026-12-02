@@ -25,7 +25,7 @@ Para la construcción de la interfaz gráfica se utilizó **Google Antigravity**
 La aplicación se comunica con **n8n Cloud** mediante dos flujos independientes (controlados desde `src/services/leadService.ts` con la bandera `USE_PRODUCTION_WEBHOOK`):
 
 - **Webhook de Captura de Leads (`POST`):**
-  - **Producción:** `https://nicoriquelme97.app.n8n.cloud/webhook/formulario-leads`
+  - **Producción:** `https://matrix-hostel-troubleshooting-heroes.trycloudflare.com/webhook/formulario-leads`
   - **Test:** `https://nicoriquelme97.app.n8n.cloud/webhook-test/formulario-leads`
 - **Webhook de Consulta y Vista Admin (`GET`):**
   - **Producción:** `https://nicoriquelme97.app.n8n.cloud/webhook/leads-vista-admin`
